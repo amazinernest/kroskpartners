@@ -1,5 +1,11 @@
 node_modules/
-dist/
-.astro/
-.DS_Store
+.next/
+out/
+.env
+.env.local
 *.log
+.pgdata/
+test-results/
+playwright-report/
+next-env.d.ts
+*.tsbuildinfo

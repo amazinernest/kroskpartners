@@ -10,7 +10,8 @@ export async function GET() {
     await db.execute(sql`select 1`);
     return Response.json({ ok: true, database: 'connected' });
   } catch (err) {
-    const msg = (err as Error).message ?? 'error';
+    const e = err as Error & { cause?: Error & { code?: string } };
+    const msg = e.cause ? `${e.cause.code ?? ''} ${e.cause.message}` : (e.message ?? 'error');
     return Response.json({ ok: false, database: 'unreachable', reason: msg.replace(/postgres(ql)?:\/\/[^\s]+/g, '[url]').slice(0, 160) }, { status: 503 });
   }
 }

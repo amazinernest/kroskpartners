@@ -7,7 +7,8 @@ async function safe<T>(fn: () => Promise<T>, fallback: T): Promise<T> {
   try {
     return await fn();
   } catch (err) {
-    console.error('[queries] database unavailable:', (err as Error).message);
+    const e = err as Error & { cause?: Error };
+    console.error('[queries] database unavailable:', e.cause?.message ?? e.message);
     return fallback;
   }
 }

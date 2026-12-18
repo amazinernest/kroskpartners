@@ -10,13 +10,13 @@ import * as schema from '../src/lib/db/schema';
 import { ARTICLES } from './seed-data/articles';
 import { TEAM_MEMBERS } from './seed-data/team';
 import { MARKET_DATA } from './seed-data/marketData';
-import { loadEnv } from './env';
+import { loadEnv, pgOptions } from './env';
 
 loadEnv();
 const slugify = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 async function main() {
-  const pool = new Pool({ connectionString: process.env.DATABASE_URL });
+  const pool = new Pool(pgOptions());
   const db = drizzle(pool, { schema });
 
   let a = 0;

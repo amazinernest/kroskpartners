@@ -1,8 +1,8 @@
 /** Removes records created by the end-to-end test suite (titles/names marked "E2E"). */
 import { Pool } from 'pg';
-import { loadEnv } from './env';
+import { loadEnv, pgOptions } from './env';
 loadEnv();
-const pool = new Pool({ connectionString: process.env.DATABASE_URL });
+const pool = new Pool(pgOptions());
 const q = async (sql: string) => (await pool.query(sql)).rowCount;
 (async () => {
   console.log('enquiries', await q(`delete from enquiries where institution like '%E2E%' or institution like '%SPAMTEST%' or internal_notes like '%E2E%'`));

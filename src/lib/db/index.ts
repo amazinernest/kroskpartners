@@ -15,12 +15,20 @@ function createPool() {
     console.warn('[db] DATABASE_URL is not set — database features are unavailable until it is configured.');
     return new Pool({ max: 1, connectionTimeoutMillis: 1000 });
   }
-  const needsSsl = /sslmode=require/.test(url) || process.env.DATABASE_SSL === 'true';
-  return new Pool({
-    connectionString: url,
-    max: Number(process.env.DATABASE_POOL_MAX ?? 5),
-    ssl: needsSsl ? { rejectUnauthorized: false } : undefined,
-  });
+  return new Pool({ ...pgConnection(url), max: Number(process.env.DATABASE_POOL_MAX ?? 5) });
+}
+
+/**
+ * Builds pg connection options from a URL. Hosted providers (Supabase, Neon, RDS…) need TLS;
+ * the `sslmode` query parameter is removed so it cannot override these options.
+ */
+export function pgConnection(url: string) {
+  const u = new URL(url);
+  const sslmode = u.searchParams.get('sslmode');
+  u.searchParams.delete('sslmode');
+  const local = ['localhost', '127.0.0.1', '::1'].includes(u.hostname);
+  const wantSsl = sslmode ? sslmode !== 'disable' : !local || process.env.DATABASE_SSL === 'true';
+  return { connectionString: u.toString(), ssl: wantSsl ? { rejectUnauthorized: false } : undefined };
 }
 
 // Reuse one pool across hot reloads in development

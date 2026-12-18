@@ -4,7 +4,7 @@ import { Pool } from 'pg';
 import { eq } from 'drizzle-orm';
 import bcrypt from 'bcryptjs';
 import * as schema from '../src/lib/db/schema';
-import { loadEnv } from './env';
+import { loadEnv, pgOptions } from './env';
 
 loadEnv();
 async function main() {
@@ -13,7 +13,7 @@ async function main() {
   const name = nameArg ?? process.env.ADMIN_NAME ?? 'Administrator';
   const password = passArg ?? process.env.ADMIN_PASSWORD ?? '';
   if (!email || password.length < 12) throw new Error('Provide ADMIN_EMAIL and an ADMIN_PASSWORD of at least 12 characters.');
-  const pool = new Pool({ connectionString: process.env.DATABASE_URL });
+  const pool = new Pool(pgOptions());
   const db = drizzle(pool, { schema });
   const passwordHash = await bcrypt.hash(password, 12);
   const existing = await db.query.users.findFirst({ where: eq(schema.users.email, email) });

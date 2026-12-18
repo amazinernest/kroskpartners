@@ -1,18 +1,62 @@
 {
   "name": "krosk-partners",
-  "version": "2.0.0",
-  "type": "module",
-  "description": "Krosk Partners Limited — Institutional Fixed Income Inter-Dealer Broker | FMDQ OTC Associate Member",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Krosk Partners Limited — FMDQ Associate Member Inter-Dealer Broker. Website and administration platform.",
   "scripts": {
-    "dev": "astro dev --host 0.0.0.0 --port 4321",
-    "build": "astro build",
-    "preview": "astro preview --port 4321"
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "tsx scripts/migrate.ts",
+    "db:seed": "tsx scripts/seed.ts",
+    "db:local": "tsx scripts/local-postgres.ts",
+    "admin:create": "tsx scripts/create-admin.ts",
+    "test:e2e": "playwright test"
+  },
+  "engines": {
+    "node": ">=20.9"
   },
   "dependencies": {
-    "astro": "^7.4.2"
+    "@fontsource-variable/inter-tight": "^5.3.1",
+    "@fontsource-variable/jetbrains-mono": "^5.3.1",
+    "@fontsource/instrument-serif": "^5.3.1",
+    "bcryptjs": "^3.0.3",
+    "drizzle-orm": "^0.45.4",
+    "gsap": "^3.15.1",
+    "lenis": "^1.3.31",
+    "lucide-react": "^1.94.0",
+    "motion": "^15.0.3",
+    "next": "^16.5.3",
+    "nodemailer": "^10.6.7",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "server-only": "^0.0.1",
+    "three": "^0.187.0",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/node": "^22.0.0",
-    "typescript": "^5.0.0"
+    "@playwright/test": "^1.66.1",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/d3-geo": "^3.1.1",
+    "@types/node": "^26.6.12",
+    "@types/nodemailer": "^8.0.2",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.187.0",
+    "@types/topojson-client": "^3.1.5",
+    "d3-geo": "^3.1.2",
+    "drizzle-kit": "^0.31.11",
+    "embedded-postgres": "^19.0.0-beta.20",
+    "lighthouse": "^13.9.0",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4.3.5",
+    "topojson-client": "^3.1.0",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "world-atlas": "^2.0.2"
   }
 }

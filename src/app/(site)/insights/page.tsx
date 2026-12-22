@@ -13,7 +13,7 @@ export async function generateMetadata({ searchParams }: { searchParams: SP }): 
   const sp = await searchParams;
   const filtered = Boolean(sp.q || sp.category || (sp.page && sp.page !== '1'));
   return {
-    title: sp.category ? `${sp.category} — Insights` : 'Insights',
+    title: sp.category ? `${sp.category} | Insights` : 'Insights',
     description: 'Market commentary from the Krosk Partners trading floor on Nigerian bonds, Treasury Bills, monetary policy and sovereign borrowing.',
     alternates: { canonical: '/insights' },
     robots: filtered ? { index: false, follow: true } : undefined,

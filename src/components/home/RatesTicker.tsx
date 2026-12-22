@@ -9,7 +9,7 @@ function Item({ q }: { q: MarketQuote }) {
       <span className="text-[0.8125rem] font-medium tracking-[-0.01em] text-ink">{q.code}</span>
       <span className="num text-[0.9rem]">{q.yieldPct}%</span>
       <span className={`num text-[0.75rem] ${dir === 'up' ? 'text-up' : dir === 'down' ? 'text-down' : 'text-slate'}`}>
-        <span aria-hidden="true">{dir === 'up' ? '▲' : dir === 'down' ? '▼' : '—'}</span>
+        <span aria-hidden="true">{dir === 'up' ? '▲' : dir === 'down' ? '▼' : '•'}</span>
         <span className="sr-only">{dir === 'up' ? 'up' : dir === 'down' ? 'down' : 'unchanged'}</span> {Math.abs(q.changeBps)}bp
       </span>
       <span className="ml-3 h-3 w-px bg-rule" aria-hidden="true" />

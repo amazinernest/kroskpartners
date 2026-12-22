@@ -8,7 +8,7 @@ export const FAQ: { group: string; items: { q: string; a: string }[] }[] = [
     items: [
       {
         q: 'What does an inter-dealer broker do?',
-        a: 'An inter-dealer broker (IDB) sits between institutions that want to buy and sell, gathering bids and offers and matching them. Krosk Partners does this for Nigerian fixed income — bonds, Treasury Bills, money market instruments and Eurobonds — under the rules that FMDQ OTC Securities Exchange sets for Associate Member IDBs.',
+        a: 'An inter-dealer broker (IDB) sits between institutions that want to buy and sell, gathering bids and offers and matching them. Krosk Partners does this for Nigerian fixed income (bonds, Treasury Bills, money market instruments and Eurobonds) under the rules that FMDQ OTC Securities Exchange sets for Associate Member IDBs.',
       },
       {
         q: 'Does Krosk Partners trade on its own account?',
@@ -33,7 +33,7 @@ export const FAQ: { group: string; items: { q: string; a: string }[] }[] = [
       },
       {
         q: 'How are trades settled?',
-        a: 'Naira instruments settle delivery-versus-payment through the Central Securities Clearing System (CSCS) — T+0 or T+2 for bills, T+2 for bonds, and T+0 to T+2 for money market paper. Eurobonds settle through Euroclear and Clearstream.',
+        a: 'Naira instruments settle delivery-versus-payment through the Central Securities Clearing System (CSCS): T+0 or T+2 for bills, T+2 for bonds, and T+0 to T+2 for money market paper. Eurobonds settle through Euroclear and Clearstream.',
       },
       {
         q: 'When is the desk open?',

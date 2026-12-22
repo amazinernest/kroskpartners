@@ -1,6 +1,6 @@
 /**
  * Small fixed-window rate limiter. In-memory, so limits are per server
- * instance — adequate for form abuse protection on a single region deployment.
+ * instance, adequate for form abuse protection on a single region deployment.
  * For multi-instance deployments, back this with Redis/Upstash.
  */
 const buckets = new Map<string, { count: number; reset: number }>();

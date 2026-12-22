@@ -100,7 +100,7 @@ export function Calculator() {
             <div>
               <div className="flex items-baseline justify-between">
                 <label htmlFor="disc-rate" className="field-label">Quoted discount rate</label>
-                <span className="num text-lg">{Number.isFinite(rate) ? rate.toFixed(2) : '—'}%</span>
+                <span className="num text-lg">{Number.isFinite(rate) ? rate.toFixed(2) : '0.00'}%</span>
               </div>
               <input id="disc-rate" type="range" min={1} max={40} step={0.05} value={Number.isFinite(rate) ? rate : 0} onChange={(e) => setRate(Number(e.target.value))} className="range w-full" />
             </div>
@@ -121,7 +121,7 @@ export function Calculator() {
                 </dl>
               </>
             ) : (
-              <p className="text-mist">Enter a positive face value, a rate below 100% and 1–366 days.</p>
+              <p className="text-mist">Enter a positive face value, a rate below 100% and between 1 and 366 days.</p>
             )}
             <RfqButton desk={instrument === 'NTB' ? 'Treasury Bills' : 'Money Market & Commercial Papers'} label="Get a firm price" className="mt-auto w-full" />
           </div>
@@ -138,7 +138,7 @@ export function Calculator() {
             <div>
               <div className="flex items-baseline justify-between">
                 <label htmlFor="ytm" className="field-label">Yield to maturity</label>
-                <span className="num text-lg">{Number.isFinite(ytm) ? ytm.toFixed(2) : '—'}%</span>
+                <span className="num text-lg">{Number.isFinite(ytm) ? ytm.toFixed(2) : '0.00'}%</span>
               </div>
               <input id="ytm" type="range" min={1} max={35} step={0.05} value={Number.isFinite(ytm) ? ytm : 0} onChange={(e) => setYtm(Number(e.target.value))} className="range w-full" />
             </div>
@@ -156,7 +156,7 @@ export function Calculator() {
                 </dl>
               </>
             ) : (
-              <p className="text-mist">Enter a positive face value, yield and 0.5–40 years to maturity.</p>
+              <p className="text-mist">Enter a positive face value, yield and between 0.5 and 40 years to maturity.</p>
             )}
             <RfqButton desk={ccy === 'NGN' ? 'Government & Corporate Bonds' : 'Nigerian Eurobonds (USD)'} label="Get a firm price" className="mt-auto w-full" />
           </div>

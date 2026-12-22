@@ -8,7 +8,7 @@ const items = [
     key: 'neutral',
     title: 'No proprietary positions',
     short: 'Neutrality',
-    body: 'As a pure inter-dealer broker, Krosk Partners does not take directional positions or trade on its own account. The only thing we optimise is the price you get — which removes the conflict that comes with dealing against a principal.',
+    body: 'As a pure inter-dealer broker, Krosk Partners does not take directional positions or trade on its own account. The only thing we optimise is the price you get, which removes the conflict that comes with dealing against a principal.',
   },
   {
     key: 'confidential',

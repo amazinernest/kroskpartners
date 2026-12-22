@@ -54,7 +54,7 @@ export default function ServicesPage() {
                   <tr key={r.label} className="border-b border-rule last:border-0">
                     <th scope="row" className="p-5 font-normal text-slate">{r.label}</th>
                     {DESKS.map((d) => (
-                      <td key={d.slug} className="p-5 align-top">{d.specs.find((s) => r.match.test(s.label))?.value ?? '—'}</td>
+                      <td key={d.slug} className="p-5 align-top">{d.specs.find((s) => r.match.test(s.label))?.value ?? 'Not applicable'}</td>
                     ))}
                   </tr>
                 ))}

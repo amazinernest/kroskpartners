@@ -11,7 +11,7 @@ export default function SiteError({ error, reset }: { error: Error & { digest?: 
       <div className="container-x pb-20 pt-[calc(var(--header-h)+5rem)]">
         <span className="tag tag-dot tag-light-dot">Something went wrong</span>
         <h1 className="mt-6 max-w-[18ch] text-h1">We couldn’t load this page.</h1>
-        <p className="mt-6 max-w-xl text-lead text-slate">This is on our side. Please try again — and if you need the desk urgently, call {SITE.phone}.</p>
+        <p className="mt-6 max-w-xl text-lead text-slate">This is on our side. Please try again. If you need the desk urgently, call {SITE.phone}.</p>
         {error.digest && <p className="num mt-4 text-xs text-slate">Reference: {error.digest}</p>}
         <div className="mt-10 flex flex-wrap gap-3">
           <Button onClick={reset}>Try again</Button>

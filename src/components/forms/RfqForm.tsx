@@ -98,7 +98,7 @@ export function RfqForm({ desk, onDone }: { desk?: string; onDone?: () => void }
         <Field name="notional" label="Size (face value)" required error={errors.notional}>
           {(p) => <input {...p} className="field" placeholder="e.g. ₦500,000,000 or $1,000,000" />}
         </Field>
-        <Field name="instrument" label="Instrument or maturity" error={errors.instrument} hint="Optional — e.g. FGN 2034, 364-day NTB">
+        <Field name="instrument" label="Instrument or maturity" error={errors.instrument} hint="Optional. For example FGN 2034 or 364-day NTB">
           {(p) => <input {...p} className="field" />}
         </Field>
       </div>

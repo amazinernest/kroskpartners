@@ -27,7 +27,7 @@ export default async function Articles({ searchParams }: { searchParams: Promise
                   <td className="p-4"><Link href={`/admin/articles/${a.id}`} className="font-medium hover:underline">{a.title}</Link><span className="block text-xs text-slate">/insights/{a.slug}</span></td>
                   <td className="p-4"><Badge tone={a.status === 'PUBLISHED' ? (scheduled ? 'amber' : 'green') : 'slate'}>{scheduled ? 'Scheduled' : a.status.toLowerCase()}</Badge></td>
                   <td className="p-4">{a.category}</td>
-                  <td className="p-4 text-slate">{formatDate(a.publishedAt) || '—'}</td>
+                  <td className="p-4 text-slate">{formatDate(a.publishedAt) || 'Not published'}</td>
                   <td className="p-4 text-slate">{formatDate(a.updatedAt)}</td>
                 </tr>
               );

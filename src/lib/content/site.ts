@@ -19,7 +19,7 @@ export const SITE = {
     mapsHref:
       'https://www.google.com/maps/search/?api=1&query=6+Tunde+Fisayo+Street+Lekki+Phase+1+Lagos',
   },
-  hours: 'Monday – Friday, 8:00 AM – 5:00 PM WAT',
+  hours: 'Monday to Friday, 8:00 AM to 5:00 PM WAT',
   parent: 'Drosk Company Limited',
   foundation: 'Drosk Development Foundation',
 };

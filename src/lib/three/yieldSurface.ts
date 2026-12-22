@@ -2,7 +2,7 @@ import * as THREE from 'three';
 
 /**
  * "Yield surface": a field of term-structure curves receding into depth.
- * Each line is a Nelson–Siegel yield curve (short end on the left, 30Y on
+ * Each line is a Nelson to Siegel yield curve (short end on the left, 30Y on
  * the right); depth is time. The surface breathes slowly, as the curve does.
  * Shared by the live hero canvas and the offline poster renderer.
  */

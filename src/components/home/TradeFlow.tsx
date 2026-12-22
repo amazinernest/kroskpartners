@@ -3,7 +3,7 @@ const steps = [
     n: '01',
     label: 'Indication',
     title: 'You tell us what you need to move',
-    body: 'Side, size and instrument — by phone, Bloomberg chat or the request form. Nothing reaches the market with your name attached.',
+    body: 'Side, size and instrument, by phone, Bloomberg chat or the request form. Nothing reaches the market with your name attached.',
     figure: 'indication',
   },
   {

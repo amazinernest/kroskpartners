@@ -93,7 +93,7 @@ export function MotionProvider({ children }: { children: React.ReactNode }) {
       cleanups.push(() => io.disconnect());
     };
     context.add(() => {
-      // Masked line reveals for headings — split lazily as each heading nears the viewport,
+      // Masked line reveals for headings, split lazily as each heading nears the viewport,
       // so no single long task splits every heading on the page.
       lazy('[data-split]', (el) => {
         const split = new SplitText(el, { type: 'lines', mask: 'lines', linesClass: 'split-line', aria: 'none' });

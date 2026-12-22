@@ -4,7 +4,7 @@ import { SITE } from '@/lib/content/site';
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
-  title: { default: `${SITE.name} — Inter-Dealer Broker for Nigerian Fixed Income`, template: `%s · ${SITE.shortName}` },
+  title: { default: `${SITE.name} | Inter-Dealer Broker for Nigerian Fixed Income`, template: `%s · ${SITE.shortName}` },
   description: SITE.description,
   applicationName: SITE.shortName,
   icons: { icon: [{ url: '/favicon.ico', sizes: 'any' }, { url: '/icon.svg', type: 'image/svg+xml' }], apple: '/apple-touch-icon.png' },

@@ -1,5 +1,5 @@
 /**
- * Art studio — renders the site's original artwork (hero posters, desk
+ * Art studio, renders the site's original artwork (hero posters, desk
  * visuals, article covers) deterministically in a browser canvas.
  *   npx esbuild art/studio.ts --bundle --outfile=art/dist/studio.js
  *   python3 art/render.py
@@ -222,7 +222,7 @@ function eurobonds() {
   ctx.beginPath(); path(geoGraticule10()); ctx.strokeStyle = 'rgba(255,255,255,0.05)'; ctx.lineWidth = 1; ctx.stroke();
   // dotted land
   const landGeo = feature(land110 as never, (land110 as { objects: { land: never } }).objects.land) as never;
-  // rasterise land once in equirectangular space, then sample it — far faster than point-in-polygon
+  // rasterise land once in equirectangular space, then sample it, far faster than point-in-polygon
   const mw = 1440, mh = 720;
   const mask = document.createElement('canvas'); mask.width = mw; mask.height = mh;
   const mctx = mask.getContext('2d')!;

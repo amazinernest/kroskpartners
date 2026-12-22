@@ -2,7 +2,7 @@
   "name": "krosk-partners",
   "version": "3.0.0",
   "private": true,
-  "description": "Krosk Partners Limited — FMDQ Associate Member Inter-Dealer Broker. Website and administration platform.",
+  "description": "Krosk Partners Limited, FMDQ Associate Member Inter-Dealer Broker. Website and administration platform.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

@@ -20,7 +20,7 @@ export function CalculatorTeaser() {
           <span className="tag tag-dot tag-light-dot" data-reveal>Yield calculator</span>
           <h2 id="calc-teaser" className="mt-5 text-h2" data-split>Check a level before you call.</h2>
           <p className="mt-6 max-w-md text-slate" data-reveal>
-            Treasury Bills are quoted on discount; what you earn is the true yield. Move the inputs to see the consideration you would pay and the return it implies — using Actual/365, the Nigerian market convention.
+            Treasury Bills are quoted on discount; what you earn is the true yield. Move the inputs to see the consideration you would pay and the return it implies, using Actual/365, the Nigerian market convention.
           </p>
           <div className="mt-8" data-reveal>
             <ButtonLink href="/calculator" variant="ink">Open the full calculator</ButtonLink>

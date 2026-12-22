@@ -13,7 +13,7 @@ export function mailConfigured() {
 /** Sends the desk an alert for a new enquiry. Returns false (and logs) when SMTP isn't configured or sending fails. */
 export async function notifyNewEnquiry(e: Enquiry): Promise<boolean> {
   if (!mailConfigured()) {
-    console.info(`[email] SMTP not configured — enquiry ${e.reference} stored without email alert.`);
+    console.info(`[email] SMTP not configured, enquiry ${e.reference} stored without email alert.`);
     return false;
   }
   const transport = nodemailer.createTransport({
@@ -38,7 +38,7 @@ export async function notifyNewEnquiry(e: Enquiry): Promise<boolean> {
   ];
   const filled = rows.filter(([, v]) => v);
   const html = `<div style="font-family:Arial,sans-serif;color:#07111F">
-    <h2 style="margin:0 0 12px">New ${e.kind === 'RFQ' ? 'RFQ' : 'enquiry'} — ${esc(e.institution)}</h2>
+    <h2 style="margin:0 0 12px">New ${e.kind === 'RFQ' ? 'RFQ' : 'enquiry'}: ${esc(e.institution)}</h2>
     <table cellpadding="6" style="border-collapse:collapse">${filled
       .map(([k, v]) => `<tr><td style="color:#5b6474;vertical-align:top">${k}</td><td><strong>${esc(v).replace(/\n/g, '<br>')}</strong></td></tr>`)
       .join('')}</table>
@@ -48,7 +48,7 @@ export async function notifyNewEnquiry(e: Enquiry): Promise<boolean> {
       from: process.env.MAIL_FROM ?? `Krosk Partners Website <no-reply@kroskpartners.com>`,
       to: process.env.ENQUIRY_NOTIFY_TO,
       replyTo: e.email ?? undefined,
-      subject: `[${e.reference}] ${e.kind === 'RFQ' ? 'RFQ' : 'Enquiry'}: ${e.institution} — ${e.desk}`,
+      subject: `[${e.reference}] ${e.kind === 'RFQ' ? 'RFQ' : 'Enquiry'}: ${e.institution}, ${e.desk}`,
       text: filled.map(([k, v]) => `${k}: ${v}`).join('\n'),
       html,
     });

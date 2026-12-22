@@ -18,7 +18,7 @@ import { mediaUrl } from '@/lib/media';
 export const revalidate = 300;
 
 export const metadata: Metadata = {
-  title: { absolute: `${SITE.name} — Inter-Dealer Broker for Nigerian Fixed Income` },
+  title: { absolute: `${SITE.name} | Inter-Dealer Broker for Nigerian Fixed Income` },
   description: SITE.description,
   alternates: { canonical: '/' },
 };
@@ -42,7 +42,7 @@ export default async function HomePage() {
             <div>
               <h2 id="intro-title" className="sr-only">Who we are</h2>
               <p className="max-w-[30ch] text-statement" data-scrub-words>
-                We sit between the bank treasuries, pension funds and asset managers that make Nigeria’s fixed income market — matching size with size, quietly, at a fair price.
+                We sit between the bank treasuries, pension funds and asset managers that make Nigeria’s fixed income market, matching size with size, quietly, at a fair price.
               </p>
               <div className="mt-14 grid grid-cols-2 gap-px overflow-hidden rounded-sm border border-rule bg-rule md:grid-cols-4">
                 {[
@@ -90,7 +90,7 @@ export default async function HomePage() {
               <span className="tag tag-dot tag-light-dot" data-reveal>From the desk</span>
               <blockquote className="mt-6">
                 <p className="text-statement" data-split>
-                  “No matter the stochastic belly-of-the-curve analysis done in this market, the truth is we will remain bid — <span className="serif-accent text-emerald">there is more money than instruments.”</span>
+                  “No matter the stochastic belly-of-the-curve analysis done in this market, the truth is we will remain bid: <span className="serif-accent text-emerald">there is more money than instruments.”</span>
                 </p>
                 <footer className="mt-6 text-sm text-slate" data-reveal>
                   {ceo.name}, in <Link href="/insights/money-bags" className="link-u inline-block py-2 text-ink">Money Bags</Link>

@@ -15,7 +15,7 @@ export default function CalculatorPage() {
         tag="Yield calculator"
         crumbs={[{ name: 'Calculator', path: '/calculator' }]}
         title={<>Run the numbers <span className="serif-accent text-emerald">before you call.</span></>}
-        intro={<p>Consideration, true yield, price, duration and DV01 for bills, commercial paper and coupon bonds — calculated with the conventions used in the Nigerian market.</p>}
+        intro={<p>Consideration, true yield, price, duration and DV01 for bills, commercial paper and coupon bonds, calculated with the conventions used in the Nigerian market.</p>}
       />
       <section className="bg-paper pb-[clamp(4rem,8vw,7rem)]" aria-label="Calculator" data-header-theme="light">
         <div className="container-x"><Calculator /></div>

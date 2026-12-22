@@ -17,7 +17,7 @@ export function QuoteRow({ q, action, onDelete }: { q?: MarketQuote; action: (s:
           <label className="text-xs text-slate">Yield %<input name="yieldPct" defaultValue={q?.yieldPct} required inputMode="decimal" className="field num !min-h-10 mt-1" placeholder="18.45" /></label>
           <label className="text-xs text-slate">Δ bps<input name="changeBps" type="number" defaultValue={q?.changeBps ?? 0} className="field num !min-h-10 mt-1" /></label>
           <label className="text-xs text-slate">Tenor<input name="tenor" defaultValue={q?.tenor ?? ''} className="field !min-h-10 mt-1" placeholder="10Y" /></label>
-          <label className="text-xs text-slate">Price<input name="price" defaultValue={q?.price ?? ''} inputMode="decimal" className="field num !min-h-10 mt-1" placeholder="—" /></label>
+          <label className="text-xs text-slate">Price<input name="price" defaultValue={q?.price ?? ''} inputMode="decimal" className="field num !min-h-10 mt-1" placeholder="0.00" /></label>
           <label className="flex min-h-10 items-center gap-2 text-sm"><input type="checkbox" name="visible" defaultChecked={q?.visible ?? true} /> Show</label>
           <div className="flex gap-2">
             <Submit variant={q ? 'light' : 'ink'}>{q ? 'Save' : 'Add'}</Submit>

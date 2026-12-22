@@ -24,13 +24,13 @@ export default async function EnquiryPage({ params }: { params: Promise<{ id: st
     ['Type', e.kind === 'RFQ' ? 'Request for quote' : 'Contact enquiry'],
     ['Institution', e.institution],
     ['Name', e.name],
-    ['Email', e.email ? <a key="e" className="underline" href={`mailto:${e.email}?subject=${encodeURIComponent(`Re: ${e.reference}`)}`}>{e.email}</a> : '—'],
+    ['Email', e.email ? <a key="e" className="underline" href={`mailto:${e.email}?subject=${encodeURIComponent(`Re: ${e.reference}`)}`}>{e.email}</a> : 'Not given'],
     ['Phone / Bloomberg', e.phone.match(/^[+\d\s()-]+$/) ? <a key="p" className="underline" href={`tel:${e.phone.replace(/[^\d+]/g, '')}`}>{e.phone}</a> : e.phone],
     ['Organisation type', e.category],
     ['Desk / topic', e.desk],
-    ['Request', e.mandate ?? '—'],
-    ['Size', e.notional ?? '—'],
-    ['Submitted from', e.sourcePath ?? '—'],
+    ['Request', e.mandate ?? 'Not given'],
+    ['Size', e.notional ?? 'Not given'],
+    ['Submitted from', e.sourcePath ?? 'Not given'],
     ['Email alert sent', e.emailNotified ? 'Yes' : 'No'],
   ];
   return (

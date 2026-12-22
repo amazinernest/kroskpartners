@@ -34,7 +34,7 @@ export function Hero() {
         </h1>
         <div className="mt-8 grid gap-8 md:mt-10 md:grid-cols-[minmax(0,30rem)_1fr] md:items-end">
           <p className="hero-fade text-lead text-[#c9d1dc]" style={{ ['--d' as string]: '0.45s' }}>
-            Krosk Partners matches institutional buyers and sellers across Nigerian bonds, Treasury Bills, money market paper and Eurobonds — with two-way prices, and your name kept out of it until the trade is done.
+            Krosk Partners matches institutional buyers and sellers across Nigerian bonds, Treasury Bills, money market paper and Eurobonds, with two-way prices, and your name kept out of it until the trade is done.
           </p>
           <div className="hero-fade flex flex-wrap gap-3 md:justify-end" style={{ ['--d' as string]: '0.6s' }}>
             <RfqButton magnetic />

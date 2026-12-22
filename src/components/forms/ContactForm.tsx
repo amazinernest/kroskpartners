@@ -37,7 +37,7 @@ export function ContactForm({ defaultTopic }: { defaultTopic?: string }) {
     return (
       <div className="rounded-sm bg-card p-8 ring-1 ring-rule md:p-12" role="status" aria-live="polite">
         <div className="grid h-12 w-12 place-items-center rounded-sm bg-signal"><Check size={22} /></div>
-        <h2 className="mt-6 text-h3">Thank you — your message is with the desk.</h2>
+        <h2 className="mt-6 text-h3">Thank you. Your message is with the desk.</h2>
         <p className="mt-3 max-w-lg text-slate">We’ll respond during desk hours ({SITE.hours}). Quote this reference if you follow up:</p>
         <p className="num mt-4 inline-block rounded-sm bg-paper px-4 py-2 text-lg">{ref}</p>
         <div className="mt-8"><Button variant="light" onClick={() => { setState('idle'); startedAt.current = Date.now(); }}>Send another message</Button></div>

@@ -23,7 +23,7 @@ export function Footer() {
         {/* Closing call to action */}
         <div className="grid gap-10 border-b border-rule-dark py-20 md:grid-cols-[1.4fr_1fr] md:items-end md:py-28">
           <div>
-            <span className="tag tag-dark tag-dot" data-reveal>Desk open {SITE.hours.replace('Monday – Friday, ', 'Mon–Fri, ')}</span>
+            <span className="tag tag-dark tag-dot" data-reveal>Desk open {SITE.hours.replace('Monday to Friday, ', 'Mon to Fri, ')}</span>
             <h2 className="mt-6 text-h1 text-white" data-split>
               Have size to move? <span className="serif-accent text-signal">Talk to the desk.</span>
             </h2>

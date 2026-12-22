@@ -75,7 +75,7 @@ export function Header() {
           aria-hidden="true"
         />
         <div className={`container-x flex h-[var(--header-h)] items-center justify-between gap-6 transition-colors duration-500 ${onDark || menu ? 'text-white' : 'text-ink'}`}>
-          <Link href="/" className="relative z-10 py-2" aria-label={`${SITE.name} — home`}>
+          <Link href="/" className="relative z-10 py-2" aria-label={`${SITE.name}, home`}>
             <Logo tone={onDark || menu ? 'light' : 'dark'} />
           </Link>
 

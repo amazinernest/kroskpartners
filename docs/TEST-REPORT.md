@@ -61,17 +61,17 @@ runs are shown. CLS is 0 on every page.
 | `/contact` | 100 / 100 | 100 | 100 | 100 | 0.2 s / 0.2 s | 10 ms / 20 ms | 0 |
 | `/privacy` | 100 / 100 | 100 | 100 | 100 | 0.2 s / 0.2 s | 0 ms / 10 ms | 0 |
 
-\* The desk page and calculator scored 98–99 for accessibility in the table run (heading-order warning
+\* The desk page and calculator scored 98 to 99 for accessibility in the table run (heading-order warning
 caused by headings hidden before their reveal animation). Fixed by hiding with opacity instead of
 `visibility`, and re-audited at **100**.
 
 **Against the 95+ targets**
 
 - Accessibility, Best Practices and SEO: **100 on every page** (after the fix above).
-- Performance, desktop: **100 on every page** (97–100).
-- Performance, mobile: **82–98**. About, Services, FAQ, Calculator, Insights and article pages reach 93–98 in
-  at least one run; the homepage scores **82–89**. The remaining cost is React/Next.js hydration of a long,
-  interactive page under 4× CPU throttling (TBT 390–720 ms), not page weight or layout shift. Already done to
+- Performance, desktop: **100 on every page** (97 to 100).
+- Performance, mobile: **82 to 98**. About, Services, FAQ, Calculator, Insights and article pages reach 93 to 98 in
+  at least one run; the homepage scores **82 to 89**. The remaining cost is React/Next.js hydration of a long,
+  interactive page under 4× CPU throttling (TBT 390 to 720 ms), not page weight or layout shift. Already done to
   reduce it: GSAP, Lenis, three.js and the RFQ dialog load after the page is interactive, headings are split
   lazily as they approach the viewport, the 3D scene only starts on interaction and never on software GPUs,
   fonts are self-hosted and subset, hero text is animated with CSS so it paints immediately.
@@ -86,6 +86,6 @@ caused by headings hidden before their reveal animation). Fixed by hiding with o
 | `tsc --noEmit` | Passes |
 | Static generation | 26 routes pre-rendered; articles and desk pages statically generated with 5-minute revalidation |
 | Database | Migrations apply cleanly to an empty database; seed is idempotent (second run inserts 0 rows) |
-| Email alerts | Not tested against a live mailbox — no SMTP credentials were available. Without SMTP the code path stores the enquiry, logs the skip and the dashboard displays a warning (verified). |
+| Email alerts | Not tested against a live mailbox, no SMTP credentials were available. Without SMTP the code path stores the enquiry, logs the skip and the dashboard displays a warning (verified). |
 | Cross-browser | Automated runs used Chromium/Chrome only. Firefox and Safari were **not** tested in this environment; the code uses standard CSS (with fallbacks) and no Chrome-only APIs, but a manual pass on Safari iOS and Firefox is recommended before launch. |
 | Real devices | Not tested on physical phones; device emulation only. |

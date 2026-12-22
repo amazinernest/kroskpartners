@@ -31,7 +31,7 @@ export const DESKS: Desk[] = [
     shortTitle: 'Bonds',
     tagline: 'The full FGN curve, sub-nationals and investment-grade corporates.',
     summary:
-      'Primary and secondary intermediation across the Nigerian sovereign curve — FGN bonds from 2 to 30 years, sovereign Sukuk, state infrastructure bonds and senior corporate debt — with two-way prices and identities kept confidential until the trade is affirmed.',
+      'Primary and secondary intermediation across the Nigerian sovereign curve: FGN bonds from 2 to 30 years, sovereign Sukuk, state infrastructure bonds and senior corporate debt. We quote two-way prices and keep identities confidential until the trade is affirmed.',
     overview: [
       'Bond desks need to move size without showing their hand. We work both sides of the FGN curve every trading day, gathering indications from dealing banks and buy-side institutions and matching interest at a price both sides can accept.',
       'Because we never take a position of our own, the only thing we are optimising for is execution quality: tight two-way prices, confidentiality before affirmation, and clean delivery-versus-payment settlement through CSCS.',
@@ -66,7 +66,7 @@ export const DESKS: Desk[] = [
     summary:
       'Continuous two-way price discovery in 91-, 182- and 364-day Nigerian Treasury Bills and CBN Open Market Operation bills, connecting bank treasuries and buy-side portfolio managers who need to adjust short-end exposure quickly.',
     overview: [
-      'The bills curve is where liquidity shows up first — and where it disappears first when CRR debits or policy moves hit the system. Our brokers stay on the screens and the phones through those moments so that a firm bid or offer can still find the other side.',
+      'The bills curve is where liquidity shows up first, and where it disappears first when CRR debits or policy moves hit the system. Our brokers stay on the screens and the phones through those moments so that a firm bid or offer can still find the other side.',
       'Quotes are made on discount rate with true yield shown alongside, and trades settle same-day or T+2 through CSCS.',
     ],
     instruments: [
@@ -97,7 +97,7 @@ export const DESKS: Desk[] = [
     shortTitle: 'Money Market',
     tagline: 'Working-capital paper and interbank liquidity, matched on tenor.',
     summary:
-      'Wholesale intermediation in rated commercial paper, bankers’ acceptances, interbank placements and repo — matching corporate issuers with institutional treasurers looking for a yield pick-up over sovereign bills.',
+      'Wholesale intermediation in rated commercial paper, bankers’ acceptances, interbank placements and repo, matching corporate issuers with institutional treasurers looking for a yield pick-up over sovereign bills.',
     overview: [
       'Money market flows are bespoke: tenor, rating and settlement date all have to line up. We hold the details of both sides and do the matching, so treasurers see a clean firm price rather than a negotiation.',
       'Paper is limited to rated, FMDQ-registered issues, and settlement can be arranged T+0, T+1 or T+2 to suit the cash position on each side.',
@@ -114,7 +114,7 @@ export const DESKS: Desk[] = [
       { label: 'Settlement', value: 'T+0 / T+1 / T+2 (bespoke)' },
       { label: 'Credit ratings', value: 'A- to AAA only' },
       { label: 'Minimum lot', value: '₦50,000,000 face value' },
-      { label: 'Indicative spread', value: '150–400 bps over NTBs' },
+      { label: 'Indicative spread', value: '150 to 400 bps over NTBs' },
       { label: 'Registry', value: 'FMDQ OTC commercial paper registry' },
       { label: 'Clearing', value: 'CSCS & settlement banks' },
     ],

@@ -1,4 +1,4 @@
-# Krosk Partners — website & administration platform
+# Krosk Partners, website & administration platform
 
 Website for **Krosk Partners Limited**, FMDQ Associate Member Inter-Dealer Broker (Lagos), rebuilt as a
 Next.js application with a PostgreSQL-backed content and enquiry system.
@@ -22,7 +22,7 @@ See also: [`docs/DESIGN-SYSTEM.md`](docs/DESIGN-SYSTEM.md), [`docs/TEST-REPORT.m
 | Framework | Next.js 16 (App Router, Turbopack), React 19, TypeScript |
 | Styling | Tailwind CSS 4 with a custom design-token layer (`src/app/globals.css`) |
 | Motion | GSAP 3.15 + ScrollTrigger + SplitText, Lenis smooth scroll, Motion (dialogs, team grid) |
-| 3D | three.js — live "yield surface" in the homepage hero (desktop, hardware GPU only) |
+| 3D | three.js, live "yield surface" in the homepage hero (desktop, hardware GPU only) |
 | Database | PostgreSQL via **Drizzle ORM** (`drizzle-orm`, `drizzle-kit`, `pg`) |
 | Auth | Database sessions, bcrypt password hashes, httpOnly cookies, ADMIN / EDITOR roles |
 | Validation | Zod (shared by client forms and API) |
@@ -38,7 +38,7 @@ migrations in `drizzle/`, and deploys cleanly to serverless hosts. Switching to 
 `src/lib/db/*`, the query helpers and the admin actions.
 
 **Why the framework changed:** the previous site was a static Astro build whose RFQ and contact forms only
-displayed a success message (one used `alert()`) — nothing was ever sent or stored. Real form handling, an
+displayed a success message (one used `alert()`), nothing was ever sent or stored. Real form handling, an
 admin dashboard and editable content need a server, so the site moved to Next.js as the brief preferred.
 
 ---
@@ -97,10 +97,10 @@ Requirements: Node.js 20.9+ (tested on 22), and either a PostgreSQL database or 
 npm install
 cp .env.example .env          # then edit values
 
-# Option A — no Postgres installed: start a throwaway local server (leave it running)
+# Option A, no Postgres installed: start a throwaway local server (leave it running)
 npm run db:local              # postgres://krosk:krosk@localhost:5433/krosk
 
-# Option B — use any Postgres: set DATABASE_URL in .env
+# Option B, use any Postgres: set DATABASE_URL in .env
 
 npm run db:migrate            # create tables
 npm run db:seed               # load articles, team and market levels from the previous site (idempotent)
@@ -144,7 +144,7 @@ All variables are documented in [`.env.example`](.env.example).
 
 ## Deployment
 
-### Option 1 — Vercel + managed Postgres (recommended)
+### Option 1, Vercel + managed Postgres (recommended)
 
 1. Create a Postgres database (Neon, Supabase, Vercel Postgres, Railway or RDS). Copy its connection string.
 2. From your machine, with `DATABASE_URL` pointing at it: `npm run db:migrate && npm run db:seed && npm run admin:create`.
@@ -155,7 +155,7 @@ All variables are documented in [`.env.example`](.env.example).
 Pages are statically generated and refreshed every 5 minutes (ISR); admin changes refresh the affected pages
 immediately.
 
-### Option 2 — VPS / Docker
+### Option 2, VPS / Docker
 
 ```bash
 npm ci && npm run build
@@ -228,15 +228,15 @@ These need input or credentials from Krosk Partners; nothing below is simulated 
 
 1. **SMTP credentials** for enquiry alerts (until then enquiries are stored and visible in the admin only).
 2. **Production database** and hosting account.
-3. **Social media links** — the previous site had LinkedIn/X/Instagram icon files but no profile URLs, so no
+3. **Social media links**, the previous site had LinkedIn/X/Instagram icon files but no profile URLs, so no
    social links are shown. Send the URLs to add them to the footer.
 4. **Legal review** of the privacy notice and terms (written from what the site actually collects).
-5. **Statistics to confirm** — the old site claimed “60+ dealing counterparties”, “100% pre-trade anonymity
+5. **Statistics to confirm**, the old site claimed “60+ dealing counterparties”, “100% pre-trade anonymity
    guaranteed”, “zero settlement failures” and a 5-minute response time. These were not verifiable and were
    removed. Provide confirmed figures if you would like them back.
-6. **Named issuers / institutions** — the old copy named specific corporates and banks (e.g. as CP issuers or
+6. **Named issuers / institutions**, the old copy named specific corporates and banks (e.g. as CP issuers or
    form placeholders) in a way that could read as client relationships. They were removed; confirm any you
    are permitted to name.
-7. **Photography** — team portraits are the firm's own. A professional shoot of the Lekki dealing floor would
+7. **Photography**, team portraits are the firm's own. A professional shoot of the Lekki dealing floor would
    add warmth to the About and Contact pages.
 8. **Indicative levels** are the figures from the old site and must be updated by the desk before launch.

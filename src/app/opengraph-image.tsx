@@ -2,7 +2,7 @@ import { ImageResponse } from 'next/og';
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 
-export const alt = 'Krosk Partners — Fixed income liquidity, brokered with discretion.';
+export const alt = 'Krosk Partners | Fixed income liquidity, brokered with discretion.';
 export const size = { width: 1200, height: 630 };
 export const contentType = 'image/png';
 

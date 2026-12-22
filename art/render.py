@@ -15,7 +15,7 @@ JOBS = [
     ('eurobonds', dict(w=1800, h=1350), 'public/images/desks/eurobonds.webp', 82),
     ('cover', dict(w=1800, h=1125, v='a', fig='₦6.449trn', cap='the deficit on page 16', k='Fiscal & Debt Analysis'), 'public/images/insights/dmo-borrowing-matrix.webp', 82),
     ('cover', dict(w=1800, h=1125, v='b', fig='+150bps', cap='and a 500bps CRR shock', k='Monetary Policy'), 'public/images/insights/cbn-policy-rate-shock.webp', 82),
-    ('cover', dict(w=1800, h=1125, v='c', fig='20–50bps', cap='of volatility, not a reversal', k='Market Structure'), 'public/images/insights/liquidity-repricing-monitor.webp', 82),
+    ('cover', dict(w=1800, h=1125, v='c', fig='20 to 50bps', cap='of volatility, not a reversal', k='Market Structure'), 'public/images/insights/liquidity-repricing-monitor.webp', 82),
     ('cover', dict(w=1800, h=1125, v='d', fig='More money', cap='than instruments', k='Finance and Investing'), 'public/images/insights/fgn-yield-curve-chart.webp', 82),
 ]
 only = sys.argv[1:]

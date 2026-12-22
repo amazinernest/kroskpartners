@@ -1,4 +1,4 @@
-# Krosk Partners — design system
+# Krosk Partners, design system
 
 Source of truth: the `@theme` block and component layer in `src/app/globals.css`. This page explains the
 decisions behind it.
@@ -7,8 +7,8 @@ decisions behind it.
 
 An editorial, institutional look: warm paper, deep ink and one bright signal colour. Influenced by the
 Valtriix reference (oversized light-weight headlines, small mono tags, dark cinematic hero, sticky
-stacked cards, restrained radii), but built around the firm's own subject matter — yield curves, tenors
-and settlement — rather than lifestyle photography. Every illustration on the site is a drawing of
+stacked cards, restrained radii), but built around the firm's own subject matter, yield curves, tenors
+and settlement, rather than lifestyle photography. Every illustration on the site is a drawing of
 something the firm actually does.
 
 ## Colour
@@ -53,7 +53,7 @@ Fluid scale (`clamp`, 320 → 1440px):
 | `text-h3` | 1.45 → 2rem | 1.12 | −0.03em |
 | `text-lead` | 1.15 → 1.4rem | 1.5 | −0.015em |
 | body | 1.0625rem | 1.6 | −0.011em |
-| `.tag` / `.kicker` | 0.6875–0.75rem mono, uppercase, +0.08em | | |
+| `.tag` / `.kicker` | 0.6875 to 0.75rem mono, uppercase, +0.08em | | |
 
 ## Layout & spacing
 
@@ -89,7 +89,7 @@ success (signal check + reference).
 
 | Pattern | Implementation | Where |
 | --- | --- | --- |
-| Headline line reveal | CSS keyframes (hero — paints immediately for LCP); GSAP SplitText masked lines elsewhere | Hero, all `data-split` headings |
+| Headline line reveal | CSS keyframes (hero, paints immediately for LCP); GSAP SplitText masked lines elsewhere | Hero, all `data-split` headings |
 | Fade-and-rise | `data-reveal`, ScrollTrigger.batch | Blocks across all pages |
 | Media mask reveal + settle | `data-mask-reveal` | Large images |
 | Parallax drift | `data-parallax` | About image |

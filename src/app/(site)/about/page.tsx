@@ -26,7 +26,7 @@ export default async function AboutPage() {
         tag="About the firm"
         crumbs={[{ name: 'About', path: '/about' }]}
         title={<>Market-neutral <span className="serif-accent text-emerald">by mandate.</span></>}
-        intro={<p>{SITE.name} is an Associate Member Inter-Dealer Broker under the rules of FMDQ Securities Exchange. We provide two-way price discovery and confidential execution in Nigerian fixed income — and we never trade for ourselves.</p>}
+        intro={<p>{SITE.name} is an Associate Member Inter-Dealer Broker under the rules of FMDQ Securities Exchange. We provide two-way price discovery and confidential execution in Nigerian fixed income, and we never trade for ourselves.</p>}
       />
 
       <section aria-hidden="true" className="bg-paper">
@@ -50,7 +50,7 @@ export default async function AboutPage() {
             <h2 id="what-title" className="max-w-[22ch] text-h2" data-split>At the centre of Nigeria’s wholesale secondary market.</h2>
             <div className="mt-10 grid gap-8 text-[1.075rem] leading-relaxed text-slate md:grid-cols-2">
               <p data-reveal>
-                We bridge commercial bank treasuries and discount houses with institutional fund managers — Pension Fund Administrators and insurance treasuries among them — across bonds, Treasury Bills, money market instruments and Eurobonds.
+                We bridge commercial bank treasuries and discount houses with institutional fund managers, including Pension Fund Administrators and insurance treasuries, across bonds, Treasury Bills, money market instruments and Eurobonds.
               </p>
               <p data-reveal>
                 By keeping pre-trade anonymity and running a continuous two-way quote flow, our registered brokers let participants execute large block trades without leaking information or moving prices against themselves.
@@ -79,7 +79,7 @@ export default async function AboutPage() {
                   {participants.slice(3).map((p) => <li key={p} className="rounded-sm border border-rule bg-paper px-4 py-3 text-sm md:text-right">{p}</li>)}
                 </ul>
               </div>
-              <p className="mt-8 max-w-2xl text-sm text-slate">Orders arrive from either side. We match them and pass the affirmed trade to settlement — counterparties are disclosed to each other only at affirmation.</p>
+              <p className="mt-8 max-w-2xl text-sm text-slate">Orders arrive from either side. We match them and pass the affirmed trade to settlement. Counterparties learn who the other side is only at affirmation.</p>
             </figure>
           </div>
         </div>

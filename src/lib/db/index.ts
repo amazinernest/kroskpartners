@@ -12,7 +12,7 @@ function createPool() {
   const url = process.env.DATABASE_URL;
   if (!url) {
     // Lets the site build and render (with empty content) before a database is connected.
-    console.warn('[db] DATABASE_URL is not set — database features are unavailable until it is configured.');
+    console.warn('[db] DATABASE_URL is not set, so database features are unavailable until it is configured.');
     return new Pool({ max: 1, connectionTimeoutMillis: 1000 });
   }
   return new Pool({ ...pgConnection(url), max: Number(process.env.DATABASE_POOL_MAX ?? 5) });

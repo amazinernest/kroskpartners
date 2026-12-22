@@ -1,7 +1,7 @@
 @import 'tailwindcss';
 
 /* ─────────────────────────────────────────────────────────────────────────
-   KROSK PARTNERS — DESIGN SYSTEM
+   KROSK PARTNERS, DESIGN SYSTEM
    Brand anchors: Krosk Navy #081426 and Krosk Emerald #086430 (from the logo).
    Ink and Paper give the warm, editorial base; Signal is the single bright
    accent, used sparingly for primary actions and live data.
@@ -106,7 +106,7 @@
   --text-statement--line-height: 1.12;
   --text-statement--letter-spacing: -0.04em;
 
-  /* Shape & depth — deliberately restrained radii */
+  /* Shape & depth, deliberately restrained radii */
   --radius-xs: 2px;
   --radius-sm: 4px;
   --radius-md: 8px;
@@ -190,7 +190,7 @@
   .section-y { padding-block: clamp(5rem, 11vw, 10rem); }
   .section-y-sm { padding-block: clamp(3.5rem, 7vw, 6rem); }
 
-  /* Eyebrow tag — small caps label, Valtriix-like chip */
+  /* Eyebrow tag, small caps label, Valtriix-like chip */
   .tag {
     display: inline-flex;
     align-items: center;
@@ -238,7 +238,7 @@
     letter-spacing: -0.02em;
   }
 
-  /* Buttons — rectangle, small radius, icon box + text roll on hover */
+  /* Buttons, rectangle, small radius, icon box + text roll on hover */
   .btn {
     --btn-bg: var(--color-ink);
     --btn-fg: var(--color-paper);

@@ -19,7 +19,7 @@ export default async function TeamPage() {
         tag="Our team"
         crumbs={[{ name: 'Team', path: '/team' }]}
         title={<>The people who <span className="serif-accent text-emerald">work your order.</span></>}
-        intro={<p>Executives, brokers and the operations and compliance specialists behind every affirmed trade — all on one floor in Lekki.</p>}
+        intro={<p>Executives, brokers and the operations and compliance specialists behind every affirmed trade, all on one floor in Lekki.</p>}
       />
       <section className="bg-paper pb-[clamp(5rem,11vw,10rem)]" aria-label="Team members" data-header-theme="light">
         <div className="container-x">

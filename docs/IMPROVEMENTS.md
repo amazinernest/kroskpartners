@@ -31,7 +31,7 @@
   strip, editorial insights layout, group band.
 - New pages: four dedicated desk pages, team page with filters and profile dialogs, FAQ, privacy, terms,
   styled 404 and error pages.
-- Original artwork for every desk, every article and the social share card — no stock photography.
+- Original artwork for every desk, every article and the social share card, no stock photography.
 - Mobile-specific layouts: full-screen animated menu, snap-scrolling desk rail, bottom-sheet dialogs.
 
 **Content**

@@ -59,7 +59,7 @@ test.describe.serial('forms reach the database and the admin', () => {
     await expect(page.getByText('₦500,000,000')).toBeVisible();
     await expect(page.getByText('Instrument: 364-day NTB')).toBeVisible();
     await page.getByLabel('Status').selectOption('IN_PROGRESS');
-    await page.getByLabel('Internal notes').fill('Called back — E2E');
+    await page.getByLabel('Internal notes').fill('Called back, E2E');
     await page.getByRole('button', { name: 'Save' }).click();
     await expect(page.getByText('Saved.')).toBeVisible();
     await page.reload();

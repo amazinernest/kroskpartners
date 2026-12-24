@@ -1,4 +1,10 @@
-# Krosk Partners, website & administration platform
+# Krosk Partners
+
+Website and administration platform for a Lagos inter dealer broker, with a Treasury Bill yield calculator, trading desk pages and a private dashboard. Designed and developed by [E65web Studio](https://www.e65web.com.ng/).
+
+**[Visit the live site](https://www.kroskpartners.com/)** | **[Read the case study](https://www.e65web.com.ng/work/krosk-partners/)**
+
+[![Krosk Partners](https://raw.githubusercontent.com/amazinernest/e65web-studio/main/assets/work/krosk-1.webp)](https://www.kroskpartners.com/)
 
 Website for **Krosk Partners Limited**, FMDQ Associate Member Inter-Dealer Broker (Lagos), rebuilt as a
 Next.js application with a PostgreSQL-backed content and enquiry system.
